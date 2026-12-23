@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- CYBER-OBSIDIAN WAVE HEADER -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:060913,55:0f172a,100:00f7ff&height=210&section=header&text=Developer%20Sparrow&fontSize=46&fontColor=00f7ff&fontAlignY=38&desc=Python%20Systems%20Engineer%20%E2%80%A2%20Fullstack%20%26%20Telegram%20Infrastructure&descSize=15&descColor=cbd5e1&descAlignY=60&animation=fadeIn" alt="Developer Sparrow Header" />
+<img width="100%" src=".assets/header.svg" alt="Developer Sparrow Header" />
 
 <!-- DYNAMIC TYPING INTRO -->
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2600&pause=900&color=00F7FF&center=true&vCenter=true&width=720&lines=Architecting+Low-Latency+Voice+%26+Live+Audio+Pipelines;Python+%E2%80%A2+ASP.NET+Core+%E2%80%A2+Asyncio+%E2%80%A2+PyTgCalls;Dockerized+Linux+Microservices+%26+Bot+Ecosystems;Cloud+Security+%E2%80%A2+API+Optimization+%E2%80%A2+Automation" alt="Typing SVG" />

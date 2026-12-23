@@ -18,8 +18,19 @@ jobs:
       contents: write
 
     steps:
+      - name: Check optional METRICS_TOKEN secret
+        id: tok
+        env:
+          METRICS_TOKEN: ${{ secrets.METRICS_TOKEN }}
+        run: |
+          if [ -n "$METRICS_TOKEN" ]; then
+            echo "has_pat=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "has_pat=false" >> "$GITHUB_OUTPUT"
+          fi
+
       - name: Generate Full Metrics SVG (with PAT)
-        if: ${{ secrets.METRICS_TOKEN != '' }}
+        if: steps.tok.outputs.has_pat == 'true'
         uses: lowlighter/metrics@v3.34
         with:
           token: ${{ secrets.METRICS_TOKEN }}
@@ -40,7 +51,7 @@ jobs:
           committer_message: "chore: update profile metrics [skip ci]"
 
       - name: Generate Clean Public Metrics SVG (Default Token)
-        if: ${{ secrets.METRICS_TOKEN == '' }}
+        if: steps.tok.outputs.has_pat != 'true'
         uses: lowlighter/metrics@v3.34
         with:
           token: ${{ github.token }}
